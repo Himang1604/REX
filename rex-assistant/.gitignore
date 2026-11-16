@@ -1,0 +1,8 @@
+.env
+logs/
+metrics.db
+build/
+dist/
+__pycache__/
+tests/__pycache__/
+.pytest_cache/
